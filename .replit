@@ -1,2 +1,25 @@
 [agent]
 expertMode = true
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Syntax Check"
+
+[[workflows.workflow]]
+name = "Syntax Check"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash -n install_xray.sh && echo \"✅ Script syntax is valid\" && head -50 install_xray.sh"
+
+[workflows.workflow.metadata]
+outputType = "console"
