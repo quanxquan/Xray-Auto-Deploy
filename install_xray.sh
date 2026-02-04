@@ -172,7 +172,7 @@ generate_keys() {
 }
 
 generate_short_id() {
-    SHORT_ID=$(openssl rand -hex 8)
+    SHORT_ID="1688"
     print_info "Short ID: $SHORT_ID"
 }
 
