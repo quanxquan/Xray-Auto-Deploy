@@ -23,13 +23,13 @@
 ## 一键安装
 
 ```bash
-bash <(curl -sL https://raw.githubusercontent.com/YOUR_USERNAME/xray-reality-installer/main/install_xray.sh)
+bash <(curl -sL https://raw.githubusercontent.com/quanxquan/Xray-Auto-Deploy/main/install_xray.sh)
 ```
 
 或者下载后运行：
 
 ```bash
-wget https://raw.githubusercontent.com/YOUR_USERNAME/xray-reality-installer/main/install_xray.sh
+wget https://raw.githubusercontent.com/quanxquan/Xray-Auto-Deploy/main/install_xray.sh
 chmod +x install_xray.sh
 sudo ./install_xray.sh
 ```

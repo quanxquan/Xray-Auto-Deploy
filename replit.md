@@ -37,7 +37,7 @@ A bash script repository for automated Xray-core installation with VLESS-Reality
 ## Usage
 This script is meant to be run on a target Linux server:
 ```bash
-bash <(curl -sL https://raw.githubusercontent.com/USERNAME/REPO/main/install_xray.sh)
+bash <(curl -sL https://raw.githubusercontent.com/quanxquan/Xray-Auto-Deploy/main/install_xray.sh)
 ```
 
 ## Notes
