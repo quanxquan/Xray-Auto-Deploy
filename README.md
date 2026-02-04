@@ -44,7 +44,7 @@ sudo ./install_xray.sh
 | Port | 监听端口（默认 443） |
 | Protocol | VLESS |
 | UUID | 自动生成的用户 ID |
-| Flow | 留空 |
+| Flow | xtls-rprx-vision |
 | Network | tcp |
 | Security | reality |
 | SNI | www.microsoft.com |

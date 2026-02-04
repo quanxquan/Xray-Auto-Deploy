@@ -195,7 +195,7 @@ create_config() {
                 "clients": [
                     {
                         "id": "${UUID}",
-                        "flow": ""
+                        "flow": "xtls-rprx-vision"
                     }
                 ],
                 "decryption": "none"
@@ -291,7 +291,7 @@ print_client_config() {
     echo -e "  Port:        ${YELLOW}${PORT}${NC}"
     echo -e "  Protocol:    ${YELLOW}VLESS${NC}"
     echo -e "  UUID:        ${YELLOW}${UUID}${NC}"
-    echo -e "  Flow:        ${YELLOW}(empty)${NC}"
+    echo -e "  Flow:        ${YELLOW}xtls-rprx-vision${NC}"
     echo -e "  Network:     ${YELLOW}tcp${NC}"
     echo -e "  Security:    ${YELLOW}reality${NC}"
     echo -e "  SNI:         ${YELLOW}${SNI}${NC}"
@@ -302,7 +302,7 @@ print_client_config() {
     echo -e "${CYAN}============================================${NC}"
     echo ""
     
-    VLESS_LINK="vless://${UUID}@${SERVER_IP}:${PORT}?encryption=none&flow=&security=reality&sni=${SNI}&fp=chrome&pbk=${PUBLIC_KEY}&sid=${SHORT_ID}&type=tcp&headerType=none#VLESS-Reality"
+    VLESS_LINK="vless://${UUID}@${SERVER_IP}:${PORT}?encryption=none&flow=xtls-rprx-vision&security=reality&sni=${SNI}&fp=chrome&pbk=${PUBLIC_KEY}&sid=${SHORT_ID}&type=tcp&headerType=none#VLESS-Reality"
     
     echo -e "${GREEN}VLESS Share Link:${NC}"
     echo -e "${YELLOW}${VLESS_LINK}${NC}"
